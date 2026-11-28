@@ -17,10 +17,10 @@ Unlike traditional patching tools that require compiling and repacking modified 
 
 ## Supported Applications Matrix
 
-NexFusion pairs with the official **NexFusion Unified Patches** bundle (`a092devs/Nexfusion-Patches`) to enhance **17+ supported application targets**:
+NexFusion pairs with the official **NexFusion Unified Patches** bundle (`a092devs/Nexfusion-Patches`) to enhance **15 supported application targets**:
 
 <details>
-<summary><b>🎥 Video, Audio & Streaming (4 Targets)</b> — <i>YouTube, YouTube Music, Crunchyroll, Stremio</i></summary>
+<summary><b>🎥 Video, Audio & Streaming (4 Targets)</b> — <i>YouTube, YouTube Music, Crunchyroll, Spotify</i></summary>
 <br>
 
 | Application | Package Identifier | Key Patch Capabilities |
@@ -28,12 +28,12 @@ NexFusion pairs with the official **NexFusion Unified Patches** bundle (`a092dev
 | **YouTube** | `com.google.android.youtube` | Ad-free playback, SponsorBlock, background audio, DeArrow replacement, custom speed/quality dialogs, swipe volume/brightness, miniplayer, ambient mode, Litho node bypass, channel search fix. |
 | **YouTube Music** | `com.google.android.apps.youtube.music` | Background playback, audio ad removal, exclusive audio stream playback, hide upgrade buttons, suppress promotional banners, SoundProof AI blocker, Playlist tags, offline fullscreen player, mark downloaded songs, third-party lyrics enhancement. |
 | **Crunchyroll** | `com.crunchyroll.crunchyroid` | Native Picture-in-Picture mode with contextual Skip Intro and Skip Credits controls; remove titles from Continue Watching feed. |
-| **Stremio** | `com.stremio.one` | Auto & manual intro/credits skipping using embedded chapters and stream metadata; auto-pick best stream; hide episode spoilers (synopses & thumbnails); avoid SDH subtitles; audio & subtitle track language memory; smoother playback buffer expansion; seamless binge watching; external player progress & subtitle hand-off. |
+| **Spotify** | `com.spotify.music` | Disable ad breaks, mute audio ads, hide ad sections/views/upsells, hide Premium tab, show unavailable tracks, sanitize sharing links, fix third-party launcher widgets. |
 
 </details>
 
 <details>
-<summary><b>💬 Social Networks & Messaging (5 Targets)</b> — <i>Instagram, X (Twitter), Reddit, Discord, LinkedIn</i></summary>
+<summary><b>💬 Social Networks (4 Targets)</b> — <i>Instagram, X (Twitter), Reddit, LinkedIn</i></summary>
 <br>
 
 | Application | Package Identifier | Key Patch Capabilities |
@@ -41,7 +41,6 @@ NexFusion pairs with the official **NexFusion Unified Patches** bundle (`a092dev
 | **Instagram** | `com.instagram.android` | Media downloader for feed posts, Reels, Stories, Highlights, and profile pictures; remove sponsored feed posts, Reels, and Story ads; anonymous Story and Live viewing; anonymous DM viewing & disappearing media viewing; strip tracking parameters; remove build expired lockout; hide Meta AI. |
 | **X (Twitter)** | `com.twitter.android` | Promoted post and ad removal; video and GIF media downloader; bypass Compose sensitive media blur interstitials without tap-to-reveal; block forced updates; telemetry blackholing. |
 | **Reddit** | `com.reddit.frontpage` | Feed and comment ad removal; guest browsing mode; sanitize shared URLs; suppress screenshot sharing bottom sheet; unmute Redgifs streams; custom feed sorting. |
-| **Discord** | `com.discord` | Suppress crash telemetry, analytics, touch logging, and advertising identifiers; native system font typography support across chat and UI surfaces. |
 | **LinkedIn** | `com.linkedin.android` | 1-tap media downloader for photos, carousel images, and progressive MP4 videos; sanitize share links; direct URL navigation bypassing redirects; hide suggested posts, promoted jobs, and premium upsells; feed filters; Material You dynamic theme. |
 
 </details>
