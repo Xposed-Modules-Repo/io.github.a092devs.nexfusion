@@ -19,7 +19,7 @@ Unlike traditional patching tools that require compiling and repacking modified 
 
 NexFusion pairs with two official patch bundle repositories:
 - **`a092devs/Nexfusion-Patches`** — **9 core targets** (YouTube, YouTube Music, Google Photos, Gboard, Gmail, Google Discover, Google Maps, Reddit, Spotify).
-- **`a092devs/NexFusion-Extras`** — **18 app families** (40 package targets including Telegram + 22 clients, WhatsApp, Instagram, X, LinkedIn, Discord, Truecaller, Prime Video, JioHotstar, CapCut, Crunchyroll, and more).
+- **`a092devs/NexFusion-Extras`** — **20 app families** (45 package targets including Telegram + 22 clients, WhatsApp, TikTok, TikTok Lite, Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Prime Video, JioHotstar, CapCut, Crunchyroll, and more).
 
 ### 1. NexFusion Patches (`a092devs/Nexfusion-Patches` — 9 Targets)
 
@@ -50,7 +50,7 @@ NexFusion pairs with two official patch bundle repositories:
 
 </details>
 
-### 2. NexFusion Extras (`a092devs/NexFusion-Extras` — 18 App Families)
+### 2. NexFusion Extras (`a092devs/NexFusion-Extras` — 20 App Families)
 
 <details>
 <summary><b>🎥 Streaming & Video (4 Targets)</b> — <i>Prime Video, JioHotstar, CapCut, Crunchyroll</i></summary>
@@ -66,7 +66,7 @@ NexFusion pairs with two official patch bundle repositories:
 </details>
 
 <details>
-<summary><b>💬 Social & Communication (7 App Families / 29 Packages)</b> — <i>Instagram, X, LinkedIn, Discord, Truecaller, Telegram (+22 clients), WhatsApp</i></summary>
+<summary><b>💬 Social & Communication (10 App Families / 33 Packages)</b> — <i>Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Telegram (+22 clients), WhatsApp, TikTok, TikTok Lite</i></summary>
 <br>
 
 | Application | Package Identifier | Key Patch Capabilities |
@@ -78,6 +78,9 @@ NexFusion pairs with two official patch bundle repositories:
 | **Truecaller** | `com.truecaller` | Enable Premium, disable banner/interstitial/V2 ads, disable telemetry, disable update prompts, disable call button haptics. |
 | **Telegram & Clients** | `org.telegram.messenger` (+22 clients) | Local Premium, in-app NexFusion settings, disable sponsored messages, allow content & story saving, hide seen/typing/story views/online status, prevent secret media self-destruct, dimmed deleted message markers, boost download/upload speed, hide update prompts. Supports Telegram, Web, Beta, Plus Messenger, Cherrygram, exteraGram, exteraGram Beta, AyuGram, Forkgram, ForkClient, Nekogram, NekoX, Nagram, Nagram X Fork, Momogram, iMe, Nicegram, Telegraph, Turrit, OctoGram, OwlGram, Telega, and X Plus. |
 | **WhatsApp** | `com.whatsapp` | In-app NexFusion settings, Ghost mode, freeze last seen, hide typing/recording/read receipts/status view/delivered ticks, disable view once, anti-disappearing & anti-revoke messages/statuses, edited message history, DND & block calls, download view once/status/profile photo, HD media, translate chat/messages, Material You & AMOLED theming with floating navigation bar and JSON theme import/export, block ads, anti-ban & Play Store installer spoofing. |
+| **Pinterest** | `com.pinterest` | Download highest-quality images and videos; remove sponsored pins and ads; sanitize share & copied links; disable tracking & advertising ID; suppress email prompts; hide comments and search history. |
+| **TikTok** | `com.zhiliaoapp.musically` / `com.ss.android.ugc.trill` | Download videos & images without watermark, Feed Ad Blocker & Content Filter, SIM & Region Bypass, Clean Share Links, Bypass Mandatory Login, Allow Screenshots, Show Seekbar, Remember Playback Speed, Stop Video Looping, Auto-Pause First Video, Force Auto Scroll, Video Fit Mode, Custom Offline Videos Limit, Show Exact Counts & Author Region, Remember Clear Display, High Refresh Rate Playback, System Font, Hide Coin & Rewards. |
+| **TikTok Lite** | `com.tiktok.lite.go` | Download without watermark, Feed Ad Blocker & Content Filter, SIM & Region Bypass, Clean Share Links, Bypass Mandatory Login, Show Seekbar, Remember Playback Speed, Stop Video Looping, Auto-Pause First Video, Force Auto Scroll, Video Fit Mode, Suppress Popups & Prompts, Disable Watch History & Telemetry, Hide Coin & Rewards. |
 
 </details>
 
