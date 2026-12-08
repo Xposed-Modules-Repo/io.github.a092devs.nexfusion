@@ -19,7 +19,7 @@ Unlike traditional patching tools that require compiling and repacking modified 
 
 NexFusion pairs with two official patch bundle repositories:
 - **`a092devs/Nexfusion-Patches`** — **9 core targets** (YouTube, YouTube Music, Google Photos, Gboard, Gmail, Google Discover, Google Maps, Reddit, Spotify).
-- **`a092devs/NexFusion-Extras`** — **20 app families** (45 package targets including Telegram + 22 clients, WhatsApp, TikTok, TikTok Lite, Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Prime Video, JioHotstar, CapCut, Crunchyroll, and more).
+- **`a092devs/NexFusion-Extras`** — **22 app families** (44 package targets including Telegram + 21 clients, WhatsApp, TikTok, TikTok Lite, Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Prime Video, JioHotstar, CapCut, Crunchyroll, and more).
 
 ### 1. NexFusion Patches (`a092devs/Nexfusion-Patches` — 9 Targets)
 
@@ -50,7 +50,7 @@ NexFusion pairs with two official patch bundle repositories:
 
 </details>
 
-### 2. NexFusion Extras (`a092devs/NexFusion-Extras` — 24 App Families)
+### 2. NexFusion Extras (`a092devs/NexFusion-Extras` — 22 App Families)
 
 <details>
 <summary><b>🎥 Streaming & Video (4 Targets)</b> — <i>Prime Video, JioHotstar, CapCut, Crunchyroll</i></summary>
@@ -66,7 +66,7 @@ NexFusion pairs with two official patch bundle repositories:
 </details>
 
 <details>
-<summary><b>💬 Social & Communication (12 App Families / 35 Packages)</b> — <i>Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Telegram (+22 clients), WhatsApp, TikTok, TikTok Lite, Facebook, Messenger</i></summary>
+<summary><b>💬 Social & Communication (10 App Families / 32 Packages)</b> — <i>Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Telegram (+21 clients), WhatsApp, TikTok, TikTok Lite</i></summary>
 <br>
 
 | Application | Package Identifier | Key Patch Capabilities |
@@ -81,8 +81,6 @@ NexFusion pairs with two official patch bundle repositories:
 | **Pinterest** | `com.pinterest` | Download highest-quality images and videos; remove sponsored pins and ads; sanitize share & copied links; disable tracking & advertising ID; suppress email prompts; hide comments and search history. |
 | **TikTok** | `com.zhiliaoapp.musically` / `com.ss.android.ugc.trill` | Download videos & images without watermark, Feed Ad Blocker & Content Filter, SIM & Region Bypass, Clean Share Links, Bypass Mandatory Login, Allow Screenshots, Show Seekbar, Remember Playback Speed, Stop Video Looping, Auto-Pause First Video, Force Auto Scroll, Video Fit Mode, Custom Offline Videos Limit, Show Exact Counts & Author Region, Remember Clear Display, High Refresh Rate Playback, System Font, Hide Coin & Rewards. |
 | **TikTok Lite** | `com.tiktok.lite.go` | Download without watermark, Feed Ad Blocker & Content Filter, SIM & Region Bypass, Clean Share Links, Bypass Mandatory Login, Show Seekbar, Remember Playback Speed, Stop Video Looping, Auto-Pause First Video, Force Auto Scroll, Video Fit Mode, Suppress Popups & Prompts, Disable Watch History & Telemetry, Hide Coin & Rewards. |
-| **Facebook** | `com.facebook.katana` | Facebook-styled in-app NexFusion settings, hide sponsored posts/reels/stories/Marketplace/search/profile ads, disable Audience Network & ad telemetry, hide suggested/AI posts, download photos/videos/Reels/Stories, anonymous story viewing & no reel watch history, hide typing & read receipts, sanitize links, external browser, AMOLED black theme. |
-| **Messenger** | `com.facebook.orca` | Hide read receipts & typing indicator, anonymous story viewing, save stories & voice messages, keep unsent messages, allow screenshots & block screenshot detection, keep chat pop-ups, fix chat head videos, original quality photos, disable analytics, hide People You May Know/stories/Meta AI/badges, longer notes, AMOLED dark theme, high refresh rate. |
 
 </details>
 
