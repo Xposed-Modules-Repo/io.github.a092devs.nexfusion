@@ -19,7 +19,7 @@ Unlike traditional patching tools that require compiling and repacking modified 
 
 NexFusion pairs with two official patch bundle repositories:
 - **`a092devs/Nexfusion-Patches`** — **9 core targets** (YouTube, YouTube Music, Google Photos, Gboard, Gmail, Google Discover, Google Maps, Reddit, Spotify).
-- **`a092devs/NexFusion-Extras`** — **22 app families** (44 package targets including Telegram + 21 clients, WhatsApp, TikTok, TikTok Lite, Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Prime Video, JioHotstar, CapCut, Crunchyroll, and more).
+- **`a092devs/NexFusion-Extras`** — **21 app families** (43 package targets including Telegram + 21 clients, WhatsApp, TikTok, TikTok Lite, Instagram, X, LinkedIn, Pinterest, Discord, Truecaller, Prime Video, JioHotstar, Crunchyroll, and more).
 
 ### 1. NexFusion Patches (`a092devs/Nexfusion-Patches` — 9 Targets)
 
@@ -50,17 +50,16 @@ NexFusion pairs with two official patch bundle repositories:
 
 </details>
 
-### 2. NexFusion Extras (`a092devs/NexFusion-Extras` — 22 App Families)
+### 2. NexFusion Extras (`a092devs/NexFusion-Extras` — 21 App Families)
 
 <details>
-<summary><b>🎥 Streaming & Video (4 Targets)</b> — <i>Prime Video, JioHotstar, CapCut, Crunchyroll</i></summary>
+<summary><b>🎥 Streaming & Video (3 Targets)</b> — <i>Prime Video, JioHotstar, Crunchyroll</i></summary>
 <br>
 
 | Application | Package Identifier | Key Patch Capabilities |
 |---|---|---|
 | **Prime Video** | `com.amazon.avod.thirdpartyclient` | Skip ads, disable AI (Alexa+ chat & companion mode), block analytics & tracking, disable auto-updates, hide device identifiers. |
 | **JioHotstar** | `in.startv.hotstar` | Premium unlock, remove live/pre-roll ads, enable screenshots (`FLAG_SECURE` & `SurfaceView`), force HDR10, bypass signature check, enable screen mirroring, disable notification prompt. |
-| **CapCut** | `com.lemon.lvoverseas` | Unlock Premium/VIP/Pro gates, remove export watermark & outro, bypass signature checks, neutralize Play Billing, block telemetry & trackers. |
 | **Crunchyroll** | `com.crunchyroll.crunchyroid` | Onmitsu runtime suite: Picture-in-Picture, ASS subtitle style & margin override, player gestures, playback speed, auto-skip segments, seek interval, screen & orientation lock, hide maturity rating/Cast/promos, allow screenshots, skip splash, background service & offline playback fixes. |
 
 </details>
