@@ -44,22 +44,7 @@ Go to **Settings → Export Logs** inside NexFusion to share logs when reporting
 
 ## Supported Apps
 
-##<div align="center">
-  <img src="https://raw.githubusercontent.com/a092devs/NexFusion/main/assets/icon.png" width="128" height="128" alt="NexFusion Logo" />
-  <h1>NexFusion</h1>
-  <p><strong>Apply patches to your favorite Android apps without modifying or reinstalling them.</strong></p>
-  <p>
-    <a href="https://github.com/Xposed-Modules-Repo/io.github.a092devs.nexfusion/releases"><img src="https://img.shields.io/github/v/release/a092devs/NexFusion?style=flat&color=1f6feb&labelColor=21262d&logo=github&label=Release" alt="Latest Release" /></a>
-    <img src="https://img.shields.io/badge/Android-8.1%2B-238636?style=flat&labelColor=21262d&logo=android&logoColor=white" alt="Android 8.1+" />
-    <img src="https://img.shields.io/badge/Requires-Root%20%2B%20LSPosed-8957e5?style=flat&labelColor=21262d" alt="Requires Root + LSPosed" />
-    <a href="https://t.me/NexFusion"><img src="https://img.shields.io/badge/Telegram%20Channel-@NexFusion-2f81f7?style=flat&labelColor=21262d&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
-    <a href="https://t.me/a092devs"><img src="https://img.shields.io/badge/Telegram-@a092devs-2f81f7?style=flat&labelColor=21262d&logo=telegram&logoColor=white" alt="Telegram Support" /></a>
-  </p>
-</div>
-
----
-
-## What is NexFusion? Patches (`a092devs/Nexfusion-Patches`)
+### NexFusion Patches (`a092devs/Nexfusion-Patches`)
 
 <details>
 <summary><b>Core Apps (9 Targets)</b> — <i>YouTube, YouTube Music, Spotify, Reddit, Google Photos, Google Maps, Gboard, Gmail, Google Discover</i></summary>
@@ -79,22 +64,7 @@ Go to **Settings → Export Logs** inside NexFusion to share logs when reporting
 
 </details>
 
-##<div align="center">
-  <img src="https://raw.githubusercontent.com/a092devs/NexFusion/main/assets/icon.png" width="128" height="128" alt="NexFusion Logo" />
-  <h1>NexFusion</h1>
-  <p><strong>Apply patches to your favorite Android apps without modifying or reinstalling them.</strong></p>
-  <p>
-    <a href="https://github.com/Xposed-Modules-Repo/io.github.a092devs.nexfusion/releases"><img src="https://img.shields.io/github/v/release/a092devs/NexFusion?style=flat&color=1f6feb&labelColor=21262d&logo=github&label=Release" alt="Latest Release" /></a>
-    <img src="https://img.shields.io/badge/Android-8.1%2B-238636?style=flat&labelColor=21262d&logo=android&logoColor=white" alt="Android 8.1+" />
-    <img src="https://img.shields.io/badge/Requires-Root%20%2B%20LSPosed-8957e5?style=flat&labelColor=21262d" alt="Requires Root + LSPosed" />
-    <a href="https://t.me/NexFusion"><img src="https://img.shields.io/badge/Telegram%20Channel-@NexFusion-2f81f7?style=flat&labelColor=21262d&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
-    <a href="https://t.me/a092devs"><img src="https://img.shields.io/badge/Telegram-@a092devs-2f81f7?style=flat&labelColor=21262d&logo=telegram&logoColor=white" alt="Telegram Support" /></a>
-  </p>
-</div>
-
----
-
-## What is NexFusion? Extras (`a092devs/NexFusion-Extras`)
+### NexFusion Extras (`a092devs/NexFusion-Extras`)
 
 <details>
 <summary><b>Social & Messaging (10 App Families)</b> — <i>WhatsApp, Telegram (+21 clients), Discord, Instagram, X, LinkedIn, Pinterest, TikTok, TikTok Lite, Truecaller</i></summary>
