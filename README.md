@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/a092devs/NexFusion/main/assets/icon.png" width="128" height="128" alt="NexFusion Logo" />
+  <img src="assets/icon.png" width="128" height="128" alt="NexFusion Logo" />
   <h1>NexFusion</h1>
   <p><strong>Apply patches to your favorite Android apps without modifying or reinstalling them.</strong></p>
   <p>
